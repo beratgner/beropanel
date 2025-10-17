@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120621064663",
+    "project_id": "cicekgotur-bb6c4",
+    "storage_bucket": "cicekgotur-bb6c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120621064663:android:07139fb1ece20efdc5eb92",
+        "android_client_info": {
+          "package_name": "com.cicekgotur.web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASI5hBKRYOPNJdXm1fdebxM7if9_iVG-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

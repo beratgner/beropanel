@@ -1,0 +1,64 @@
+{
+  "_layout-1ad1f898.js": {
+    "css": [
+      "assets/layout-ebc80d16.css"
+    ],
+    "file": "assets/layout-1ad1f898.js",
+    "imports": [
+      "_vendor-8cbbeb5d.js"
+    ],
+    "isDynamicEntry": true
+  },
+  "_vendor-8cbbeb5d.js": {
+    "file": "assets/vendor-8cbbeb5d.js"
+  },
+  "layout.css": {
+    "file": "assets/layout-ebc80d16.css",
+    "src": "layout.css"
+  },
+  "resources/css/layout-builder.css": {
+    "file": "assets/layout-builder-4ef87913.css",
+    "isEntry": true,
+    "src": "resources/css/layout-builder.css"
+  },
+  "resources/js/app.js": {
+    "dynamicImports": [
+      "resources/js/bootstrap.js",
+      "_layout-1ad1f898.js",
+      "resources/js/components/layout-builder/LayoutBuilder.vue"
+    ],
+    "file": "assets/app-7857aba1.js",
+    "isEntry": true,
+    "src": "resources/js/app.js"
+  },
+  "resources/js/bootstrap.js": {
+    "file": "assets/bootstrap-2e3f672b.js",
+    "imports": [
+      "_layout-1ad1f898.js",
+      "_vendor-8cbbeb5d.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/js/bootstrap.js"
+  },
+  "resources/js/components/layout-builder/LayoutBuilder.css": {
+    "file": "assets/LayoutBuilder-707e2a4a.css",
+    "src": "resources/js/components/layout-builder/LayoutBuilder.css"
+  },
+  "resources/js/components/layout-builder/LayoutBuilder.vue": {
+    "css": [
+      "assets/LayoutBuilder-707e2a4a.css"
+    ],
+    "file": "assets/LayoutBuilder-5aac79d9.js",
+    "imports": [
+      "_layout-1ad1f898.js",
+      "_vendor-8cbbeb5d.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/js/components/layout-builder/LayoutBuilder.vue"
+  },
+  "resources/sass/app.scss": {
+    "file": "assets/app-c8b7e42c.css",
+    "isEntry": true,
+    "src": "resources/sass/app.scss"
+  }
+}
